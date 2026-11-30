@@ -111,94 +111,61 @@
         </div>
       </div>
 
-      <figure class="arch-card" id="stack-diagram" aria-label="Core platform stack and daily operations">
-        <div class="arch-header">
-          <div>
-            <span class="arch-eyebrow">Fig. 1</span>
-            <h2 class="arch-title">The six platforms I run, and what I do on each</h2>
-          </div>
-          <div class="arch-filters" role="group" aria-label="Highlight responsibility">
-            <button type="button" class="arch-filter is-active" data-layer="all">All <span>6</span></button>
-            <button type="button" class="arch-filter" data-layer="dev">Development <span>3</span></button>
-            <button type="button" class="arch-filter" data-layer="admin">Admin &amp; tickets <span>6</span></button>
-            <button type="button" class="arch-filter" data-layer="ai">AI automation <span>6</span></button>
-          </div>
-        </div>
-
-        <div class="arch-body">
-          <div class="stack-groups">
-            <div class="stack-group">
-              <div class="group-label">
-                <span>Development and administration</span>
-                <span class="group-meta">Dev · Admin · AI</span>
-              </div>
-              <div class="platform-grid">
-                <div class="platform-node" data-roles="all dev admin ai" tabindex="0" role="button" data-desc="Intranet architecture, CUI governance across commercial and government programs, Power Automate document workflows and daily admin tickets.">
-                  <span class="node-code">M365</span>
-                  <strong>SharePoint</strong>
-                  <small>Intranet, governance, 2 TB CUI</small>
-                </div>
-                <div class="platform-node" data-roles="all dev admin ai" tabindex="0" role="button" data-desc="Workspace provisioning, governance, executive Teams Talks broadcasts, admin onboarding and user support.">
-                  <span class="node-code">M365</span>
-                  <strong>Microsoft Teams</strong>
-                  <small>Collaboration, governance</small>
-                </div>
-                <div class="platform-node" data-roles="all dev admin ai" tabindex="0" role="button" data-desc="Out-of-the-box replatform, 100+ Flow Designer flows, Service Catalog items, Integration Hub spokes and employee lifecycle scoping.">
-                  <span class="node-code">ITSM</span>
-                  <strong>ServiceNow</strong>
-                  <small>Catalog, Flow Designer, CSA</small>
-                </div>
-              </div>
-            </div>
-
-            <div class="stack-group">
-              <div class="group-label">
-                <span>Engineering and knowledge administration</span>
-                <span class="group-meta">Admin · AI</span>
-              </div>
-              <div class="platform-grid">
-                <div class="platform-node" data-roles="all admin ai" tabindex="0" role="button" data-desc="Project configuration, permissions, ticket operations, and automated reporting and offboarding scripts.">
-                  <span class="node-code">Agile</span>
-                  <strong>Jira</strong>
-                  <small>Issue tracking, project admin</small>
-                </div>
-                <div class="platform-node" data-roles="all admin ai" tabindex="0" role="button" data-desc="Knowledge base administration, space permissions, documentation structure and automated audits.">
-                  <span class="node-code">Docs</span>
-                  <strong>Confluence</strong>
-                  <small>Documentation, spaces</small>
-                </div>
-                <div class="platform-node" data-roles="all admin ai" tabindex="0" role="button" data-desc="Repository administration, user access management, offboarding automation and hosting internal admin scripts.">
-                  <span class="node-code">SCM</span>
-                  <strong>GitLab</strong>
-                  <small>Source control, access admin</small>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="bus" aria-hidden="true">
-            <span>Cross-platform operations and automation</span>
-          </div>
-
-          <div class="ops-lanes">
-            <div class="ops-lane" data-roles="all dev">
-              <span class="lane-tag">Development and architecture</span>
-              <p>Custom workflows, catalog consolidation, site architecture and requirements scoping across SharePoint, Teams and ServiceNow.</p>
-            </div>
-            <div class="ops-lane" data-roles="all admin">
-              <span class="lane-tag">Admin and tickets</span>
-              <p>Day-to-day administration, permissions, governance and ticket resolution across all six platforms.</p>
-            </div>
-            <div class="ops-lane" data-roles="all ai">
-              <span class="lane-tag">Claude Code toolkit</span>
-              <p>AI-assisted scripts for cross-platform reporting, user offboarding and one-off administrative tasks.</p>
-            </div>
-          </div>
-        </div>
-
-        <figcaption class="arch-footer" id="stack-readout" aria-live="polite">
-          <span class="readout-text">Pick a layer or select a platform to see how it fits into my daily work</span>
+      <figure class="stack-card" aria-labelledby="stack-title">
+        <figcaption class="stack-head">
+          <span class="fig-label">Fig. 1</span>
+          <h2 class="stack-title" id="stack-title">What I do on each platform</h2>
         </figcaption>
+        <div class="table-scroll">
+          <table class="stack-table">
+            <thead>
+              <tr>
+                <th scope="col">Platform</th>
+                <th scope="col">Build</th>
+                <th scope="col">Administer</th>
+                <th scope="col">Automate</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">SharePoint Online</th>
+                <td data-label="Build">Intranet hub architecture, Power Automate document workflow</td>
+                <td data-label="Administer">Governance across commercial and government programs, permissions, tickets</td>
+                <td data-label="Automate">Toolkit via Microsoft Graph with Azure app permissions</td>
+              </tr>
+              <tr>
+                <th scope="row">Microsoft Teams</th>
+                <td data-label="Build">Workspace provisioning, executive Teams Talks broadcasts</td>
+                <td data-label="Administer">Governance, admin onboarding, user support</td>
+                <td data-label="Automate" class="none">—</td>
+              </tr>
+              <tr>
+                <th scope="row">ServiceNow</th>
+                <td data-label="Build">Service Catalog items, 100+ Flow Designer flows, employee lifecycle requirements</td>
+                <td data-label="Administer">Certified System Administrator, daily tickets</td>
+                <td data-label="Automate">Flow Designer; toolkit calls from flows planned</td>
+              </tr>
+              <tr>
+                <th scope="row">Jira</th>
+                <td data-label="Build" class="none">—</td>
+                <td data-label="Administer">Project configuration, permissions, ticket operations</td>
+                <td data-label="Automate">Toolkit via Data Center REST API</td>
+              </tr>
+              <tr>
+                <th scope="row">Confluence</th>
+                <td data-label="Build" class="none">—</td>
+                <td data-label="Administer">Spaces, permissions, documentation structure</td>
+                <td data-label="Automate">Toolkit via Data Center REST API</td>
+              </tr>
+              <tr>
+                <th scope="row">GitLab</th>
+                <td data-label="Build" class="none">—</td>
+                <td data-label="Administer">Repositories, user access</td>
+                <td data-label="Automate">Hosts internal admin scripts</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </figure>
     </section>
 
@@ -207,7 +174,7 @@
       <div class="section-header">
         <span class="section-num">01</span>
         <h2 id="projects-heading">Selected projects</h2>
-        <p class="section-sub">Three projects at Iridium Communications: moving off legacy tools, cutting customization debt and making everyday systems easier to maintain</p>
+        <p class="section-sub">Four projects at Iridium Communications: three platform migrations and the toolkit I use to automate routine admin work</p>
       </div>
 
       <div class="project-list">
@@ -217,16 +184,24 @@
             <div class="project-intro">
               <p class="route">Customized legacy instance <svg width="14" height="14" aria-hidden="true"><use href="#i-arrow"/></svg> out-of-the-box ServiceNow</p>
               <h3>ServiceNow replatform and employee lifecycle overhaul</h3>
-              <p>We moved off an older, heavily customized ServiceNow instance to a clean out-of-the-box instance so the platform would be maintainable long term. As a team of four working with an implementation vendor over several months, we rebuilt the core service delivery layer from the ground up.</p>
+              <p>We moved off an older, heavily customized ServiceNow instance to a clean out-of-the-box instance so the platform would be maintainable long term. A team of four, working with an implementation vendor over several months, rebuilt the core service delivery layer from the ground up.</p>
+              <dl class="role">
+                <dt>My role</dt>
+                <dd>One of the primary builders of the new catalog items and Flow Designer flows. Took part in QA and UAT. Now leading requirements for the employee lifecycle overhaul.</dd>
+              </dl>
             </div>
-            <ul class="project-points">
-              <li><strong>Workflows and catalog.</strong> Recreated legacy workflow engine processes as 100+ Flow Designer flows and rebuilt the Service Catalog from scratch, consolidating 200+ legacy items to under 100 with near feature parity.</li>
-              <li><strong>Integrations and change.</strong> Re-established Integration Hub spokes and redesigned the Change Management process for the new instance.</li>
-              <li><strong>Employee lifecycle, nearly complete.</strong> Leading requirements scoping and coordinating a development team to move onboarding and offboarding from a separate workflow engine into ServiceNow.</li>
-            </ul>
+            <div class="how">
+              <h4>How it worked</h4>
+              <ul class="project-points">
+                <li><strong>Catalog review.</strong> We decided which of the 200+ legacy items to keep based on how much each was used and whether its process could be automated or combined with another item. The rebuilt catalog has under 100 items with near feature parity.</li>
+                <li><strong>Flows.</strong> Processes from the legacy workflow engine were rebuilt as 100+ Flow Designer flows on the new instance.</li>
+                <li><strong>Integrations and change.</strong> Re-established Integration Hub spokes and redesigned the Change Management process.</li>
+                <li><strong>Employee lifecycle, nearly complete.</strong> Coordinating a development team to move onboarding and offboarding from a separate workflow engine into ServiceNow.</li>
+              </ul>
+            </div>
           </div>
 
-          <div class="drawing" aria-label="ServiceNow replatform, before and after">
+          <div class="drawing" aria-label="How the legacy catalog was reduced">
             <dl class="figures">
               <div class="figure figure-lead">
                 <dt>Catalog items</dt>
@@ -242,28 +217,33 @@
               </div>
             </dl>
 
-            <div class="flow flow-2">
+            <p class="drawing-caption">Fig. 2 · The review every legacy catalog item went through</p>
+            <div class="flow flow-review">
               <div class="box box-muted">
-                <span class="box-label">Before</span>
-                <strong>Heavily customized instance</strong>
-                <ul class="box-list">
-                  <li>200+ sprawling catalog items</li>
-                  <li>Legacy workflow engine debt</li>
-                  <li>Separate HR lifecycle engine</li>
+                <span class="box-label">Input</span>
+                <strong>200+ legacy items</strong>
+                <p>Built up over years on the customized instance</p>
+              </div>
+              <div class="connector" aria-hidden="true"><svg width="20" height="20"><use href="#i-arrow"/></svg></div>
+              <div class="box">
+                <span class="box-label">Review</span>
+                <ul class="checks">
+                  <li>Is it still used?</li>
+                  <li>Can the process be automated?</li>
+                  <li>Can it be combined with another item?</li>
                 </ul>
               </div>
-              <div class="connector" aria-hidden="true">
-                <span>Rebuilt from scratch</span>
-                <svg width="20" height="20"><use href="#i-arrow"/></svg>
+              <div class="connector" aria-hidden="true"><svg width="20" height="20"><use href="#i-arrow"/></svg></div>
+              <div class="outcomes">
+                <div class="node">Kept and rebuilt</div>
+                <div class="node">Combined with another item</div>
+                <div class="node node-retired">Retired</div>
               </div>
+              <div class="connector" aria-hidden="true"><svg width="20" height="20"><use href="#i-arrow"/></svg></div>
               <div class="box box-target">
-                <span class="box-label">After</span>
-                <strong>Clean out-of-the-box instance</strong>
-                <ul class="box-list">
-                  <li>Under 100 consolidated catalog items</li>
-                  <li>Integration Hub spokes and redesigned Change Management</li>
-                  <li>Employee lifecycle in ServiceNow <em class="state">nearly complete</em></li>
-                </ul>
+                <span class="box-label">Output</span>
+                <strong>Under 100 items</strong>
+                <p>On the out-of-the-box instance, backed by 100+ flows</p>
               </div>
             </div>
           </div>
@@ -273,18 +253,26 @@
         <article class="project" id="project-docushare">
           <div class="project-head">
             <div class="project-intro">
-              <p class="route">DocuShare <svg width="14" height="14" aria-hidden="true"><use href="#i-arrow"/></svg> SharePoint Online</p>
+              <p class="route">DocuShare <svg width="14" height="14" aria-hidden="true"><use href="#i-arrow"/></svg> SharePoint Online and a secure enclave</p>
               <h3>2 TB DocuShare to SharePoint migration</h3>
-              <p>I led a nine-month migration of 2 TB of company data, including Controlled Unclassified Information (CUI), from legacy DocuShare into SharePoint Online, coordinating 12 primary stakeholder groups and more than 20 content ownership groups.</p>
+              <p>A nine-month migration of 2 TB of company data, including Controlled Unclassified Information (CUI), out of legacy DocuShare, coordinated across 12 primary stakeholder groups and more than 20 content ownership groups.</p>
+              <dl class="role">
+                <dt>My role</dt>
+                <dd>Led the migration, from planning and cutover scheduling to cleanup with content owners.</dd>
+              </dl>
             </div>
-            <ul class="project-points">
-              <li><strong>Tool failures and duplicates.</strong> DocuShare carried heavy custom metadata, and the migration tool often errored out and duplicated data mid-transfer. Validation, deduplication and batch retries made sure every file and metadata record landed cleanly.</li>
-              <li><strong>Stakeholder coordination.</strong> Scheduled cutovers across 20+ ownership groups to keep downtime minimal while holding strict CUI compliance boundaries.</li>
-              <li><strong>Long-term ownership.</strong> Once the data was across, content owners reorganized and cleaned up their department libraries in SharePoint.</li>
-            </ul>
+            <div class="how">
+              <h4>How it worked</h4>
+              <ul class="project-points">
+                <li><strong>Metadata mapping.</strong> DocuShare carried heavy custom metadata. We used Tsunami to move the content and map that metadata into SharePoint.</li>
+                <li><strong>CUI separation.</strong> CUI did not go into the general tenant. It moved into a secure enclave, so compliance boundaries held through the migration.</li>
+                <li><strong>Duplicates.</strong> The migration tool sometimes errored out and duplicated data mid-transfer. Content owners reported duplicates in their libraries, and we removed them over the following months.</li>
+                <li><strong>Cutovers.</strong> Scheduled with each of the 20+ ownership groups to keep downtime minimal. Owners then reorganized their department libraries themselves.</li>
+              </ul>
+            </div>
           </div>
 
-          <div class="drawing" aria-label="DocuShare to SharePoint migration pipeline">
+          <div class="drawing" aria-label="DocuShare migration routes">
             <dl class="figures">
               <div class="figure figure-lead">
                 <dt>Data migrated, including CUI</dt>
@@ -304,28 +292,38 @@
               </div>
             </dl>
 
-            <div class="flow flow-3">
+            <p class="drawing-caption">Fig. 3 · Where the content went</p>
+            <div class="flow flow-fork">
               <div class="box">
-                <span class="box-label">1 · Source</span>
+                <span class="box-label">Source</span>
                 <strong>DocuShare</strong>
-                <p>2 TB of data, custom metadata schemas, CUI-classified records</p>
+                <p>2 TB with custom metadata schemas</p>
               </div>
               <div class="connector" aria-hidden="true"><svg width="20" height="20"><use href="#i-arrow"/></svg></div>
               <div class="box">
-                <span class="box-label">2 · Migration and cleanup</span>
-                <strong>Problems worked through</strong>
-                <ul class="chips">
-                  <li>Frequent tool errors</li>
-                  <li>Duplicate removal</li>
-                  <li>Metadata mapping</li>
-                </ul>
+                <span class="box-label">Transfer</span>
+                <strong>Tsunami</strong>
+                <p>Content moved and metadata mapped to SharePoint</p>
               </div>
-              <div class="connector" aria-hidden="true"><svg width="20" height="20"><use href="#i-arrow"/></svg></div>
-              <div class="box box-target">
-                <span class="box-label">3 · Destination</span>
-                <strong>SharePoint Online</strong>
-                <p>20+ ownership groups and 12 stakeholder units, now organized by their owners</p>
+              <div class="fork" aria-hidden="true">
+                <svg viewBox="0 0 40 120" preserveAspectRatio="none" width="40" height="100%"><path d="M0 60 H16 M16 60 V24 H40 M16 60 V96 H40" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
               </div>
+              <div class="fork-targets">
+                <div class="box box-target">
+                  <span class="box-label">General content</span>
+                  <strong>SharePoint Online</strong>
+                  <p>Libraries for 20+ ownership groups</p>
+                </div>
+                <div class="box box-secure">
+                  <span class="box-label">CUI</span>
+                  <strong>Secure enclave</strong>
+                  <p>Kept apart from the general tenant</p>
+                </div>
+              </div>
+            </div>
+            <div class="after-bar">
+              <span class="box-label">After cutover</span>
+              <span>Duplicates reported by content owners and removed over several months</span>
             </div>
           </div>
         </article>
@@ -336,19 +334,43 @@
             <div class="project-intro">
               <p class="route">WordPress, ADP, file shares <svg width="14" height="14" aria-hidden="true"><use href="#i-arrow"/></svg> SharePoint intranet</p>
               <h3>Company intranet and document automation</h3>
-              <p>Internal content had to come off an insecure public-facing website, and resources were scattered across WordPress, ADP and local file shares. We consolidated them into one secure SharePoint Online intranet.</p>
+              <p>Internal content had to come off an insecure public-facing website, and resources were scattered across WordPress, ADP and local file shares. We consolidated them into one secure SharePoint Online intranet that 1,000+ people now use.</p>
+              <dl class="role">
+                <dt>My role</dt>
+                <dd>Built the intranet structure, designed and led training for site owners and contributors, and built the document management workflow.</dd>
+              </dl>
             </div>
-            <ul class="project-points">
-              <li><strong>Federated hub.</strong> Each department maintains its own SharePoint site, and department news rolls up to the main intranet home site alongside regular CEO Teams Talks.</li>
-              <li><strong>Training.</strong> I designed and led the training program for site owners and contributors so departments could own their pages. It was very well received across the company.</li>
-              <li><strong>Document management.</strong> Built a company-wide Power Automate document management workflow that is still in daily use with minimal fixes since launch.</li>
-            </ul>
+            <div class="how">
+              <h4>How it worked</h4>
+              <ul class="project-points">
+                <li><strong>Hub sites.</strong> Each of the 12 departments has its own hub site and can associate further sites under it, so departments own their structure without touching anyone else’s.</li>
+                <li><strong>News.</strong> News rolls up through every site to the company home site, where Marketing curates the main news page alongside CEO Teams Talks.</li>
+                <li><strong>Training.</strong> Site owners and contributors were trained to run their own pages, so content stays current without a central bottleneck.</li>
+                <li><strong>Document workflow.</strong> A company-wide Power Automate document management workflow handles dozens of documents a month and has needed only minimal fixes since launch.</li>
+              </ul>
+            </div>
           </div>
 
-          <div class="drawing" aria-label="SharePoint intranet hub topology">
-            <div class="flow flow-3 topology">
-              <div class="column">
-                <span class="box-label">Retired sources</span>
+          <div class="drawing" aria-label="Intranet hub structure">
+            <dl class="figures">
+              <div class="figure figure-lead">
+                <dt>Department hub sites</dt>
+                <dd>12</dd>
+              </div>
+              <div class="figure">
+                <dt>Intranet users</dt>
+                <dd>1,000+</dd>
+              </div>
+              <div class="figure">
+                <dt>Documents through the workflow</dt>
+                <dd>Dozens <small>a month</small></dd>
+              </div>
+            </dl>
+
+            <p class="drawing-caption">Fig. 4 · Site structure and how news moves up it</p>
+            <div class="tree">
+              <div class="tree-retired">
+                <span class="box-label">Retired</span>
                 <div class="node node-retired">Public site on WordPress</div>
                 <div class="node node-retired">ADP portal pages</div>
                 <div class="node node-retired">Local file shares</div>
@@ -357,22 +379,86 @@
                 <span>Consolidated</span>
                 <svg width="20" height="20"><use href="#i-arrow"/></svg>
               </div>
-              <div class="column">
-                <span class="box-label">Department sites</span>
-                <div class="node">Sites maintained by each department</div>
-                <div class="node">Trained site owners</div>
-                <div class="node">Power Automate document workflow</div>
-              </div>
-              <div class="connector" aria-hidden="true">
-                <span>News rollup</span>
-                <svg width="20" height="20"><use href="#i-arrow"/></svg>
-              </div>
-              <div class="column">
-                <span class="box-label">Intranet hub</span>
-                <div class="box box-target">
-                  <strong>Company home site</strong>
-                  <p>Department news and CEO Teams Talks in one place</p>
+              <div class="tree-levels">
+                <div class="box box-target tree-top">
+                  <span class="box-label">Company home site</span>
+                  <strong>Main news page, curated by Marketing</strong>
+                  <p>With CEO Teams Talks</p>
                 </div>
+                <div class="tree-link" aria-hidden="true"><span>News rolls up</span></div>
+                <div class="hubs" role="img" aria-label="12 department hub sites">
+                  <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span>
+                  <span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span>
+                </div>
+                <p class="tree-note">Department hub sites, each owned by its department</p>
+                <div class="tree-link" aria-hidden="true"><span>News rolls up</span></div>
+                <div class="node node-dashed tree-bottom">Associated sites under a hub, where a department needs them</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project" id="project-toolkit">
+          <div class="project-head">
+            <div class="project-intro">
+              <p class="route">Manual admin checklists <svg width="14" height="14" aria-hidden="true"><use href="#i-arrow"/></svg> scripted, reviewed runs</p>
+              <h3>Claude Code admin toolkit</h3>
+              <p>A toolkit built with Claude Code that runs the repeatable parts of platform administration, such as termination checklists and standard tickets, against SharePoint, Jira and Confluence. It is built so that nothing changes in a system without the person running it seeing and accepting what will happen.</p>
+              <dl class="role">
+                <dt>My role</dt>
+                <dd>Designed and built it, and use it for daily admin work.</dd>
+              </dl>
+            </div>
+            <div class="how">
+              <h4>How it worked</h4>
+              <ul class="project-points">
+                <li><strong>Connections.</strong> SharePoint through Microsoft Graph with Azure app permissions. Jira and Confluence Data Center through their REST APIs with a personal access token.</li>
+                <li><strong>What it runs.</strong> Repeatable termination checklists and standard tickets that used to be worked by hand.</li>
+                <li><strong>Safeguards.</strong> Every task that writes is clearly marked. It supports dry runs that show what would change, and the person running a write must confirm they understand the risk before anything is changed.</li>
+                <li><strong>Next.</strong> GitHub and Artifactory automation, and letting ServiceNow flows call the toolkit directly.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="drawing" aria-label="Toolkit connections and run sequence">
+            <div class="toolkit">
+              <div>
+                <p class="drawing-caption">Fig. 5 · Connections</p>
+                <table class="conn-table">
+                  <thead>
+                    <tr><th scope="col">System</th><th scope="col">Access</th><th scope="col">Status</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><th scope="row">SharePoint</th><td>Microsoft Graph, Azure app permissions</td><td><span class="status status-live">In use</span></td></tr>
+                    <tr><th scope="row">Jira Data Center</th><td>REST API, personal access token</td><td><span class="status status-live">In use</span></td></tr>
+                    <tr><th scope="row">Confluence Data Center</th><td>REST API, personal access token</td><td><span class="status status-live">In use</span></td></tr>
+                    <tr><th scope="row">GitHub</th><td>—</td><td><span class="status">Planned</span></td></tr>
+                    <tr><th scope="row">Artifactory</th><td>—</td><td><span class="status">Planned</span></td></tr>
+                    <tr><th scope="row">ServiceNow flows</th><td>Flows call the toolkit</td><td><span class="status">Planned</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div>
+                <p class="drawing-caption">Fig. 6 · How a task that writes is run</p>
+                <ol class="steps">
+                  <li>
+                    <span class="step-num">1</span>
+                    <div><strong>Pick a task</strong><p>Read-only tasks run straight away. Tasks that write are marked as such.</p></div>
+                  </li>
+                  <li>
+                    <span class="step-num">2</span>
+                    <div><strong>Dry run</strong><p>Shows exactly what would change, without changing anything.</p></div>
+                  </li>
+                  <li>
+                    <span class="step-num">3</span>
+                    <div><strong>Confirm the risk</strong><p>The person running it must agree they understand what the write will do.</p></div>
+                  </li>
+                  <li class="step-final">
+                    <span class="step-num">4</span>
+                    <div><strong>Run</strong><p>Changes are applied to the target system.</p></div>
+                  </li>
+                </ol>
               </div>
             </div>
           </div>
@@ -398,11 +484,9 @@
             <h3>Business Systems Analyst &amp; Developer</h3>
             <p class="company">Iridium Communications</p>
             <ul>
-              <li>Built an AI toolkit with Claude Code that automates admin work (reporting, user offboarding and one-off scripts) across SharePoint, Teams, ServiceNow, Jira, Confluence and GitLab.</li>
-              <li>Co-delivered the ServiceNow out-of-the-box replatform: 100+ Flow Designer flows, 200+ catalog items consolidated to under 100, Integration Hub spokes re-established and Change Management redesigned.</li>
-              <li>Leading requirements scoping for a nearly complete ServiceNow employee lifecycle overhaul, coordinating a development team to move onboarding and offboarding off a separate workflow engine.</li>
-              <li>Onboarded 4 team members to SharePoint and Teams administration as part of the role transition.</li>
-              <li>Oversee SharePoint and M365 governance across commercial and government programs, along with daily admin and ticket work on all six core platforms.</li>
+              <li>One of the primary builders of the catalog items and 100+ Flow Designer flows in the ServiceNow replatform, and now leading requirements for the employee lifecycle overhaul. <a class="xref" href="#project-servicenow">Project 1</a></li>
+              <li>Built a Claude Code toolkit that runs termination checklists and standard tickets through Microsoft Graph and the Jira and Confluence APIs, with dry runs and write confirmations. <a class="xref" href="#project-toolkit">Project 4</a></li>
+              <li>Oversee SharePoint and M365 governance across commercial and government programs, handle daily admin on all six platforms, and onboarded 4 team members to SharePoint and Teams administration.</li>
             </ul>
           </div>
         </li>
@@ -416,10 +500,9 @@
             <h3>SharePoint and Teams Administrator</h3>
             <p class="company">Iridium Communications</p>
             <ul>
-              <li>Led a 9-month migration of 2 TB of data, including CUI-classified content, from DocuShare to SharePoint across 12 stakeholder groups and 20+ content ownership groups with minimal downtime.</li>
-              <li>Consolidated content from an insecure public WordPress site, ADP and local file shares into a new federated SharePoint Online intranet, and designed and led training for department owners.</li>
-              <li>Built a Power Automate document management system still in daily use company-wide with minimal fixes since launch.</li>
-              <li>Worked with stakeholders to gather requirements, implement site architecture and support change management in an Agile environment.</li>
+              <li>Led the nine-month, 2 TB migration from DocuShare, moving CUI into a secure enclave and general content into SharePoint Online. <a class="xref" href="#project-docushare">Project 2</a></li>
+              <li>Built the SharePoint intranet of 12 department hub sites used by 1,000+ people, its document workflow, and the training for site owners. <a class="xref" href="#project-intranet">Project 3</a></li>
+              <li>Gathered requirements with stakeholders and implemented site architecture in an Agile environment.</li>
             </ul>
           </div>
         </li>
@@ -519,10 +602,14 @@
           <span class="cred-label">Automation, data and tooling</span>
           <ul class="tags">
             <li>Power Automate</li>
+            <li>Flow Designer</li>
+            <li>Microsoft Graph</li>
+            <li>Jira and Confluence REST APIs</li>
             <li>PowerShell</li>
             <li>Claude Code</li>
             <li>Hermes and local AI</li>
             <li>ShareGate</li>
+            <li>Tsunami</li>
             <li>Power BI</li>
             <li>SQL, DAX, VBA</li>
             <li>Project Web App</li>

@@ -2,13 +2,13 @@
 
 Personal portfolio for Mitchell Johnson, hosted at **https://chully-co.github.io**.
 
-A static GitHub Pages site with no build step or dependencies. It includes project case studies, full resume experience, a print/save-as-PDF stylesheet, light and dark themes, and an interactive platform-stack diagram.
+A static GitHub Pages site with no build step or dependencies. It includes project case studies, full resume experience, a print/save-as-PDF stylesheet, light and dark themes, and diagrams of how each project worked.
 
 ## Files
 
 - `index.html` — content, metadata, and inline SVG icons
 - `styles.css` — design system, responsive layouts, motion, and print styles
-- `script.js` — theme toggle and the platform-stack filter
+- `script.js` — theme toggle
 - `assets/social-card.png` — social sharing image
 - `assets/favicon.svg` — browser icon
 - `.nojekyll` — disables Jekyll processing
@@ -34,11 +34,11 @@ Colors and typography live in the token block (`/* tokens:start */` to `/* token
 
 ## Add a future project link
 
-Add a `.route`-style line or a `.btn btn-secondary` link inside a project's `.project-intro`. To add another project, copy an `article.project` and replace its copy, figures, and drawing.
+Add a `.route`-style line or a `.btn btn-secondary` link inside a project's `.project-intro`. To add another project, copy an `article.project` and replace its copy, role, "How it worked" list, figures, and drawing.
 
 ## Interaction and accessibility
 
-The hero diagram filters platforms by responsibility and shows details when a platform is selected (mouse or keyboard). The only motion is a short fade on load, and it respects `prefers-reduced-motion`. All content stays readable without JavaScript.
+The platform table and project diagrams are plain HTML and CSS, and the platform table prints with the résumé. The only motion is a short fade on load, and it respects `prefers-reduced-motion`. All content stays readable without JavaScript.
 
 ## Publish
 

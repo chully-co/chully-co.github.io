@@ -2,13 +2,13 @@
 
 Personal portfolio for Mitchell Johnson, hosted at **https://chully-co.github.io**.
 
-A static GitHub Pages site with no build step or JavaScript dependencies. It includes project case studies, full resume experience, a print/save-as-PDF stylesheet, light and dark themes, and a pointer-reactive systems map.
+A static GitHub Pages site with no build step or dependencies. It includes project case studies, full resume experience, a print/save-as-PDF stylesheet, light and dark themes, and an interactive platform-stack diagram.
 
 ## Files
 
-- `index.html` — content, metadata, and inline SVG connection paths
+- `index.html` — content, metadata, and inline SVG icons
 - `styles.css` — design system, responsive layouts, motion, and print styles
-- `script.js` — theme toggle, reveal behavior, print button, and systems-map interaction
+- `script.js` — theme toggle and the platform-stack filter
 - `assets/social-card.png` — social sharing image
 - `assets/favicon.svg` — browser icon
 - `.nojekyll` — disables Jekyll processing
@@ -30,26 +30,15 @@ Edit the semantic sections in `index.html`:
 - Full experience timeline
 - Capabilities and background
 
-Colors and typography live in `:root` and `:root[data-theme="dark"]` at the top of `styles.css`.
+Colors and typography live in the token block (`/* tokens:start */` to `/* tokens:end */`) at the top of `styles.css`.
 
 ## Add a future project link
 
-Each case study has a marked comment where public links can go. Add a `.project-links` block after the tags, for example:
-
-```html
-<div class="project-links">
-  <a href="https://example.com/sharepoint-project" target="_blank" rel="noopener noreferrer">
-    Open the SharePoint project <span aria-hidden="true">↗</span>
-  </a>
-  <a href="projects/document-automation.html">Read the technical write-up</a>
-</div>
-```
-
-The existing styles support text links, screenshots, or links to future case-study pages. To add another project, copy a `.case-study` article and replace its copy, facts, tags, and visual.
+Add a `.route`-style line or a `.btn btn-secondary` link inside a project's `.project-intro`. To add another project, copy an `article.project` and replace its copy, figures, and drawing.
 
 ## Interaction and accessibility
 
-The hero systems map uses lightweight DOM transforms and SVG paths. Connections stay attached as nodes move. Pointer parallax responds to mouse and pen input, ambient motion pauses offscreen and in hidden tabs, and everything respects `prefers-reduced-motion`. Core content and static diagrams remain available without JavaScript.
+The hero diagram filters platforms by responsibility and shows details when a platform is selected (mouse or keyboard). The only motion is a short fade on load, and it respects `prefers-reduced-motion`. All content stays readable without JavaScript.
 
 ## Publish
 

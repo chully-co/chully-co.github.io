@@ -195,32 +195,14 @@
             </figure>
 
             <figure class="fig">
-              <figcaption><span class="fig-num">Fig. 2</span>Changes after hire, which can start in ADP or ServiceNow</figcaption>
-              <table class="change-table">
-                <thead>
-                  <tr><th scope="col">Change</th><th scope="col">What ServiceNow sends</th></tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row">Manager change</th>
-                    <td>
-                      <div class="approvals">
-                        <span class="pill">Current manager approves</span>
-                        <span class="plus" aria-hidden="true">+</span>
-                        <span class="pill">New manager approves</span>
-                      </div>
-                    </td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Name change</th>
-                    <td>Its own set of tickets</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Other changes</th>
-                    <td>Tasks chosen by which fields changed, so teams only get work that affects them</td>
-                  </tr>
-                </tbody>
-              </table>
+              <figcaption><span class="fig-num">Fig. 2</span>Changes after hire</figcaption>
+              <div class="change-flow">
+                <div class="node"><strong>A change is made</strong><small>In ADP or ServiceNow</small></div>
+                <div class="hf-arrow" aria-hidden="true"><svg width="20" height="20"><use href="#i-arrow"/></svg></div>
+                <div class="node"><strong>ServiceNow reads what changed</strong><small>The type of change sets the path</small></div>
+                <div class="hf-arrow" aria-hidden="true"><svg width="20" height="20"><use href="#i-arrow"/></svg></div>
+                <div class="node node-accent"><strong>Only the work that applies</strong><small>The approvals and tasks for that change</small></div>
+              </div>
             </figure>
           </article>
 
